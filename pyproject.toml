@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "brispy"
-version = "0.2.0"
+version = "0.2.1"
 description = "A wrapper for Brisnet single-file past-performance data files."
 authors = [
     { name = "Matt" }
@@ -19,6 +19,7 @@ dependencies = [
 test = ["coverage>=7.6"]
 
 [tool.setuptools.packages.find]
+where = ["src"]
 include = ["brispy*"]
 
 [tool.setuptools.package-data]
@@ -27,8 +28,8 @@ include = ["brispy*"]
 
 [tool.coverage.run]
 branch = true
-source = ["brispy"]
-omit = ["brispy/singlefile/tests/*"]
+source = ["src/brispy"]
+omit = ["src/brispy/singlefile/tests/*"]
 
 [tool.coverage.report]
 fail_under = 100
