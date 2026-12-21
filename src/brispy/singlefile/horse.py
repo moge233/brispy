@@ -316,20 +316,20 @@ class SingleFileHorseStats:
                 get_lifetime_earnings_wet(row)
             ),
             SingleFileRecordWithYear(
-                get_current_year(row),
                 get_current_year_starts(row),
                 get_current_year_wins(row),
                 get_current_year_places(row),
                 get_current_year_shows(row),
-                get_current_year_earnings(row)
+                get_current_year_earnings(row),
+                get_current_year(row)
             ),
             SingleFileRecordWithYear(
-                get_previous_year(row),
                 get_previous_year_starts(row),
                 get_previous_year_wins(row),
                 get_previous_year_places(row),
                 get_previous_year_shows(row),
-                get_previous_year_earnings(row)
+                get_previous_year_earnings(row),
+                get_previous_year(row)
             ),
             SingleFileRecord(
                 get_lifetime_starts(row),
